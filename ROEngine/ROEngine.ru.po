@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-05-10 08:20+0000\n"
+"PO-Revision-Date: 2026-05-19 22:53+0000\n"
 "Last-Translator: -Red- <jarik261208@gmail.com>\n"
 "Language-Team: Russian <https://weblate.darklightgames.com/projects/"
 "darkesthour/roengine/ru/>\n"
@@ -76,7 +76,7 @@ msgid "ROVoicePack.EnemyString[3]"
 msgstr "Сапёр!"
 
 msgid "ROVoicePack.EnemyString[4]"
-msgstr "ПТ солдаты!"
+msgstr "Бронебойщики!"
 
 msgid "ROVoicePack.EnemyString[8]"
 msgstr "Вражеская артиллерия!"
