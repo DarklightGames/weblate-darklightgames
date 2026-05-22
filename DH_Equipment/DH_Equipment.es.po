@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-05-10 08:20+0000\n"
+"PO-Revision-Date: 2026-05-23 03:22+0000\n"
 "Last-Translator: Ramitos <srgtalq@gmail.com>\n"
 "Language-Team: Spanish <https://weblate.darklightgames.com/projects/"
 "darkesthour/dh_equipment/es/>\n"
@@ -49,25 +49,25 @@ msgid "DH_RedSmokeWeapon.ItemName"
 msgstr "Granada Señalizadora M16"
 
 msgid "DHBinocularsItemAllied.ItemName"
-msgstr "Binoculares M13 6x30"
+msgstr "M13 Binoculars 6x30"
 
 msgid "DH_OrangeSmokeWeapon.ItemName"
-msgstr "Granada Señalizadora RauchSichtzeichen Orange 160"
+msgstr "Granada Señalizadora RS-O 160"
 
 msgid "DHTrenchMaceItem_Grenade.ItemName"
-msgstr "Mazo de trinchera"
+msgstr "Mazo del tio Gerundio"
 
 msgid "DHBinocularsItemItalian.ItemName"
 msgstr "Fratelli Koristka 7x50"
 
 msgid "DHTrenchMaceItem.ItemName"
-msgstr "Palo de Trinchera"
+msgstr "Palo de trinchera"
 
 msgid "DHTrenchMaceItem_Bone.ItemName"
-msgstr "Palo de hueso"
+msgstr "Hueso destroza cabezas"
 
 msgid "DHBrokenBottleItem.ItemName"
-msgstr "Vino Rosso 'Bass-net' Edición 2009"
+msgstr "Vino tinto 'Bass-net' Edición 2009"
 
 msgid "DH_ParachuteStaticLine.ItemName"
 msgstr "Linea estatica"
