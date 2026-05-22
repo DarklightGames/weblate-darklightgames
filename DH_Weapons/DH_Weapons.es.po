@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-12-08 09:43+0000\n"
+"PO-Revision-Date: 2026-05-23 03:22+0000\n"
 "Last-Translator: Ramitos <srgtalq@gmail.com>\n"
 "Language-Team: Spanish <https://weblate.darklightgames.com/projects/"
 "darkesthour/dh_weapons/es/>\n"
@@ -19,13 +19,13 @@ msgid "DH_GeratPIIWeapon.ItemName"
 msgstr "Gerat Potsdam II"
 
 msgid "DH_G43ScopedWeapon.ItemName"
-msgstr "G 43 (ZF4)"
+msgstr "G 43 (Mira ZF4)"
 
 msgid "DH_PanzerschreckWeapon.ItemName"
 msgstr "RPzB 54 'Panzerschreck'"
 
 msgid "DH_SVT40ScopedWeapon.ItemName"
-msgstr "Tokarev SVT-40 (PU)"
+msgstr "Tokarev SVT-40 (Mira PU)"
 
 msgid "DH_M1928_50rndWeapon.ItemName"
 msgstr "M1928A1 Thompson (50 balas)"
@@ -37,7 +37,7 @@ msgid "DH_ZB30Weapon.ItemName"
 msgstr "ZB-30"
 
 msgid "DH_GLWeapon.ItemName"
-msgstr "Granada Antitanque StG 24 x7 \"Geballte Ladung\""
+msgstr "Geballte Ladung"
 
 msgid "DH_SpringfieldA1Weapon.ItemName"
 msgstr "Springfield M1903A1"
@@ -67,7 +67,7 @@ msgid "DH_DP27LateWeapon.ItemName"
 msgstr "DP-27"
 
 msgid "DH_Vz24Weapon.ItemName"
-msgstr "Rifle Vz.24"
+msgstr "Vz.24"
 
 msgid "DH_Kz8cmGrW42Weapon.Description"
 msgstr "Kurz 8cm Granatwerfer 42"
@@ -79,10 +79,10 @@ msgid "DH_DT29Weapon.ItemName"
 msgstr "DT-29"
 
 msgid "DH_M1924Weapon.ItemName"
-msgstr "Rifle M1924"
+msgstr "FN Modelo 1924"
 
 msgid "DH_Vz24ScopedWeapon.ItemName"
-msgstr "Rifle Vz.24 (IOR)"
+msgstr "Vz.24 (Mira IOR)"
 
 msgid "DH_MP40Weapon.ItemName"
 msgstr "MP 40"
@@ -94,7 +94,7 @@ msgid "DH_Kar98Weapon.ItemName"
 msgstr "Kar 98k"
 
 msgid "DH_Kar98ScopedWeapon.ItemName"
-msgstr "Rifle de francotirador Kar 98k (ZF39)"
+msgstr "Kar 98k (Mira ZF39)"
 
 msgid "DH_PanzerFaustWeapon.ItemName"
 msgstr "Panzerfaust 60"
@@ -106,13 +106,13 @@ msgid "DH_DT29Ammo.ItemName"
 msgstr "Cargador DT29"
 
 msgid "DH_EnfieldNo4ScopedWeapon.ItemName"
-msgstr "Enfield No.4 Mk.I (T) (No.32)"
+msgstr "Enfield No.4 Mk.I (Mira T No.32)"
 
 msgid "DH_ViSWeapon.ItemName"
 msgstr "ViS wz.35"
 
 msgid "DH_ColtM1914Weapon.ItemName"
-msgstr "Kongsberg Colten M/1914 Pistole"
+msgstr "Kongsberg Colten M1914"
 
 msgid "DH_G41Weapon.ItemName"
 msgstr "G 41(W)"
@@ -202,7 +202,7 @@ msgid "DH_BHPWeapon.ItemName"
 msgstr "FN Browning High Power"
 
 msgid "DH_M9531Weapon.ItemName"
-msgstr "Rifle 31.M"
+msgstr "31.M Mannlicher"
 
 msgid "DH_M1928_20rndWeapon.ItemName"
 msgstr "M1928A1 Thompson (20 balas)"
@@ -271,7 +271,7 @@ msgid "DH_Kz8cmGrW42Vehicle.VehicleNameString"
 msgstr "Kurz 8cm Granatwerfer 42"
 
 msgid "DH_VK98Weapon.ItemName"
-msgstr "Rifle VK 98"
+msgstr "VK 98"
 
 msgid "DH_F1GrenadeWeapon.ItemName"
 msgstr "Granada F1"
@@ -304,7 +304,7 @@ msgid "DH_PPSh41Ammo.ItemName"
 msgstr "Cargador de 71 balas de 7.62 mm"
 
 msgid "DH_STG44ScopedWeapon.ItemName"
-msgstr "Rifle de Asalto StG 44 (ZF4)"
+msgstr "StG 44 (Mira ZF4)"
 
 msgid "DH_MN9130ScopedPEWeapon.ItemName"
 msgstr "Mosin M91/30 (Mira PE)"
@@ -328,7 +328,7 @@ msgid "DH_STG44Weapon.ItemName"
 msgstr "StG 44"
 
 msgid "DH_WitchEnder666Weapon.ItemName"
-msgstr "WitchEnder 666 'Satan's Bane'"
+msgstr "El Bate de Satanas"
 
 msgid "DH_Kar98NoCoverWeapon.ItemName"
 msgstr "Kar 98k (Mira descubierta)"
@@ -340,7 +340,7 @@ msgid "DH_LtypeGrenadeWeapon.ItemName"
 msgstr "Granada Anti tanque OTO bomba Tipo L"
 
 msgid "DH_MAB42Weapon.ItemName"
-msgstr "Moschetto Automatico Beretta M1938/42"
+msgstr "MAB 42"
 
 msgid "DH_Wz35Weapon.ItemName"
 msgstr "Rifle antitanque Wz-35"
@@ -454,7 +454,7 @@ msgid "DH_VK98Weapon.NativeItemName"
 msgstr "Volkssturmkarabiner 98"
 
 msgid "DH_Vz24ScopedWeapon.NativeItemName"
-msgstr "ZB vz.24 Puska (IOR)"
+msgstr "ZB vz.24 Puska (Mira IOR)"
 
 msgid "DH_Vz24Weapon.NativeItemName"
 msgstr "ZB vz.24 Puska"
