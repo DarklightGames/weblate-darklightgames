@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-04-01 03:57+0000\n"
+"PO-Revision-Date: 2026-05-23 03:22+0000\n"
 "Last-Translator: Ramitos <srgtalq@gmail.com>\n"
 "Language-Team: Spanish <https://weblate.darklightgames.com/projects/"
 "darkesthour/dh_vehicles/es/>\n"
@@ -16,7 +16,7 @@ msgid "DH_AchillesTank.VehicleNameString"
 msgstr "Achilles Mk.IC"
 
 msgid "DH_Autoblinda43ArmoredCar.VehicleNameString"
-msgstr "Autoblinda 43"
+msgstr "Carro Blindado Autoblinda 43"
 
 msgid "DH_AutoblindaArmoredCar.VehicleNameString"
 msgstr "Carro Blindado Autoblinda 41"
@@ -61,19 +61,19 @@ msgid "DH_GAZ67Vehicle.VehicleNameString"
 msgstr "GAZ-67"
 
 msgid "DH_GMCTruckSupport.VehicleNameString"
-msgstr "GMC CCKW (Logística)"
+msgstr "Camión GMC CCKW (Logística)"
 
 msgid "DH_GMCTruckTransport.VehicleNameString"
-msgstr "GMC CCKW (Transporte)"
+msgstr "Camión GMC CCKW (Transporte)"
 
 msgid "DH_GermanCarrierTransport.VehicleNameString"
-msgstr "Bren 731(e)"
+msgstr "Bren Carrier 731(e)"
 
 msgid "DH_GreyhoundArmoredCar_British.VehicleNameString"
 msgstr "Carro Blindado Greyhound"
 
 msgid "DH_HellcatTank.VehicleNameString"
-msgstr "M18 Hellcat"
+msgstr "M18 'Hellcat'"
 
 msgid "DH_HetzerDestroyer.VehicleNameString"
 msgstr "Jagdpanzer 38(t) 'Hetzer'"
@@ -88,7 +88,7 @@ msgid "DH_ISU152Destroyer.VehicleNameString"
 msgstr "ISU-152"
 
 msgid "DH_JacksonTank.VehicleNameString"
-msgstr "M36 Jackson"
+msgstr "M36 'Jackson'"
 
 msgid "DH_JagdpantherTank.VehicleNameString"
 msgstr "Jagdpanzer V 'Jagdpanther'"
@@ -118,7 +118,7 @@ msgid "DH_M7Priest.VehicleNameString"
 msgstr "M7 Priest"
 
 msgid "DH_OpelBlitz.VehicleNameString"
-msgstr "Opel Blitz"
+msgstr "Camión Opel Blitz"
 
 msgid "DH_OpelBlitzSupport.VehicleNameString"
 msgstr "Camión Opel Blitz (Logística)"
@@ -160,7 +160,7 @@ msgid "DH_SdKfz2519DTransport.VehicleNameString"
 msgstr "Sd.Kfz.251/9 Ausf.D \"Stummel\""
 
 msgid "DH_SdKfz251_22Transport.VehicleNameString"
-msgstr "Semioruga Sd.Kfz.251/22"
+msgstr "Carro Blindado Sd.Kfz.251/22 'Pakwagen'"
 
 msgid "DH_Sdkfz105Transport.VehicleNameString"
 msgstr "Carro Blindado Sd.Kfz. 10/5"
@@ -277,7 +277,7 @@ msgid "DH_ZiS5vTruckTransport.VehicleNameString"
 msgstr "Camión ZiS-5V (Transporte)"
 
 msgid "DH_GreyhoundArmoredCar.VehicleNameString"
-msgstr "Carro Blindado M8"
+msgstr "Carro Blindado M8 'Greyhound'"
 
 msgid "DH_LocustTank.VehicleNameString"
 msgstr "M22 Locust **WIP**"
@@ -292,7 +292,7 @@ msgid "DH_PanzerIVGEarlyTank.VehicleNameString"
 msgstr "Panzer IV Ausf.G"
 
 msgid "DH_Sdkfz2342ArmoredCar.VehicleNameString"
-msgstr "Carro Blindado Sd.Kfz.234/2"
+msgstr "Carro Blindado Sd.Kfz.234/2 'Puma'"
 
 msgid "DH_ShermanTankA_M4A176W.VehicleNameString"
 msgstr "M4A1(76) Sherman"
@@ -304,7 +304,7 @@ msgid "DH_ChurchillMkVIITank.VehicleNameString"
 msgstr "Churchill Mk.VII"
 
 msgid "DH_GMCTruck.VehicleNameString"
-msgstr "GMC CCKW"
+msgstr "Camión GMC CCKW"
 
 msgid "DH_JagdpanzerIVL70Destroyer.VehicleNameString"
 msgstr "Jagdpanzer IV/70(V)"
@@ -316,7 +316,7 @@ msgid "DH_T_4F1Tank.VehicleNameString"
 msgstr "T-IV versión F"
 
 msgid "DH_ShermanTank_M4A3E8_ZombieSlayer.VehicleNameString"
-msgstr "Sherman M4A3E8 'Zombie Slayer'"
+msgstr "Sherman M4A3E8 'Mata morochos'"
 
 msgid "DH_AutocarrettaOMSupport.VehicleNameString"
 msgstr "Camión Autocarretta OM 36Mt (Logistica)"
@@ -1254,13 +1254,13 @@ msgid "DH_DieGlocke.VehicleNameString"
 msgstr "La Campana"
 
 msgid "DH_EyeE.VehicleNameString"
-msgstr "Ojo malvado"
+msgstr "El Ojo Malvado"
 
 msgid "DH_EyeN.VehicleNameString"
-msgstr "Ojo nefasto"
+msgstr "El Ojo Nefasto"
 
 msgid "DH_EyeW.VehicleNameString"
-msgstr "Ojo embrujado"
+msgstr "El Ojo Embrujado"
 
 msgid "DH_UFO.VehicleNameString"
 msgstr "Objeto volador no identificado"
