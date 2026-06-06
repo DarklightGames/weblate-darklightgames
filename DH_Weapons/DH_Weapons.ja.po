@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-11-11 18:43+0000\n"
+"PO-Revision-Date: 2026-06-07 04:22+0000\n"
 "Last-Translator: mineshipjp <mineshipjp@gmail.com>\n"
 "Language-Team: Japanese <https://weblate.darklightgames.com/projects/"
 "darkesthour/dh_weapons/ja/>\n"
@@ -132,10 +132,10 @@ msgid "DH_GLWeapon.ItemName"
 msgstr "StG 24 x7 収束手榴弾"
 
 msgid "DH_GeratPIIWeapon.ItemName"
-msgstr "ゲレートポツダム2"
+msgstr "Gerät Potsdam Ⅱ"
 
 msgid "DH_GeratPWeapon.ItemName"
-msgstr "ゲレートポツダム"
+msgstr "Gerät Potsdam"
 
 msgid "DH_GreaseGunWeapon.ItemName"
 msgstr "M3 Grease Gun"
