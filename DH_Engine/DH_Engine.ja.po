@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-05-15 02:06+0000\n"
-"Last-Translator: Weblate Admin <cmbasnett@proton.me>\n"
+"PO-Revision-Date: 2026-06-17 11:22+0000\n"
+"Last-Translator: mineshipjp <mineshipjp@gmail.com>\n"
 "Language-Team: Japanese <https://weblate.darklightgames.com/projects/"
 "darkesthour/dh_engine/ja/>\n"
 "Language: ja\n"
@@ -33,7 +33,7 @@ msgid "DHATGunTouchMessage.Controls<1>.Text"
 msgstr "回転する"
 
 msgid "DHATCannonMessage.GunIsRotating"
-msgstr "大砲は回転中です"
+msgstr "大砲は旋回中です"
 
 msgid "DHATCannonMessage.CannotEnter"
 msgstr "この大砲はすでに使用中です"
