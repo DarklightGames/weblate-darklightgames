@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-06-07 04:22+0000\n"
+"PO-Revision-Date: 2026-06-17 11:22+0000\n"
 "Last-Translator: mineshipjp <mineshipjp@gmail.com>\n"
 "Language-Team: Japanese <https://weblate.darklightgames.com/projects/"
 "darkesthour/dh_weapons/ja/>\n"
@@ -159,7 +159,7 @@ msgid "DH_Kar98Weapon.NativeItemName"
 msgstr "Karabiner 98k"
 
 msgid "DH_Kz8cmGrW42Weapon.NativeItemName"
-msgstr "Kurz 8cm Granatwerfer 42"
+msgstr "8cm kurzer Granatwerfer 42"
 
 msgid "DH_M1924Weapon.NativeItemName"
 msgstr "M1924 Puska"
@@ -246,10 +246,10 @@ msgid "DH_KorovinWeapon.ItemName"
 msgstr "Korovin 1941 \"PPK\""
 
 msgid "DH_Kz8cmGrW42Vehicle.VehicleNameString"
-msgstr "Kurz 8cm Granatwerfer 42 迫撃砲"
+msgstr "8cm kurzer Granatwerfer 42"
 
 msgid "DH_Kz8cmGrW42Weapon.Description"
-msgstr "Kurz 8cm Granatwerfer 42 迫撃砲"
+msgstr "8cm kurzer Granatwerfer 42"
 
 msgid "DH_Kz8cmGrW42Weapon.ItemName"
 msgstr "Kz 8cm GrW 42 迫撃砲"
@@ -261,13 +261,13 @@ msgid "DH_M1924Weapon.ItemName"
 msgstr "M1924 小銃"
 
 msgid "DH_M1928_20rndWeapon.ItemName"
-msgstr "M1928A1 Thompson (20発マガジン)"
+msgstr "M1928A1 Thompson (20rd)"
 
 msgid "DH_M1928_30rndWeapon.ItemName"
-msgstr "M1928A1 Thompson (30発マガジン)"
+msgstr "M1928A1 Thompson (30rd)"
 
 msgid "DH_M1928_50rndWeapon.ItemName"
-msgstr "M1928A1 Thompson (50発マガジン)"
+msgstr "M1928A1 Thompson (50rd)"
 
 msgid "DH_M1A1CarbineWeapon.ItemName"
 msgstr "M1A1 Carbine"
@@ -282,7 +282,7 @@ msgid "DH_M1GrenadeWeapon.ItemName"
 msgstr "Mk II 手榴弾"
 
 msgid "DH_M1T17CarbineWeapon.ItemName"
-msgstr "M2 Carbine"
+msgstr "M1/T17 Automatic Carbine"
 
 msgid "DH_M2MortarVehicle.VehicleNameString"
 msgstr "60mm M2 迫撃砲"
@@ -294,10 +294,10 @@ msgid "DH_M34GrenadeWeapon.ItemName"
 msgstr "RG vz.34 手榴弾"
 
 msgid "DH_M38Weapon.ItemName"
-msgstr "Mosin M38"
+msgstr "Mosin-Nagant M1938"
 
 msgid "DH_M44Weapon.ItemName"
-msgstr "Mosin M44"
+msgstr "Mosin-Nagant M1944"
 
 msgid "DH_M712Weapon.ItemName"
 msgstr "Mauser M712 'Schnellfeuer'"
@@ -324,10 +324,10 @@ msgid "DH_MKB42HWeapon.ItemName"
 msgstr "Mkb 42(H)"
 
 msgid "DH_MN9130ScopedPEWeapon.ItemName"
-msgstr "Mosin M91/30 (PE)"
+msgstr "Mosin-Nagant M1891/30 (PE)"
 
 msgid "DH_MN9130ScopedWeapon.ItemName"
-msgstr "Mosin M91/30 (PU)"
+msgstr "Mosin-Nagant M1891/30 (PU)"
 
 msgid "DH_STG44ScopedWeapon.ItemName"
 msgstr "StG 44 (ZF4)"
@@ -345,7 +345,7 @@ msgid "DH_Vz24Weapon.ItemName"
 msgstr "Vz.24"
 
 msgid "DH_MN9130Weapon.ItemName"
-msgstr "Mosin M91/30"
+msgstr "Mosin-Nagant M1891/30"
 
 msgid "DH_MP3008Weapon.ItemName"
 msgstr "MP 3008"
@@ -405,13 +405,13 @@ msgid "DH_PPS43Weapon.ItemName"
 msgstr "PPS-43"
 
 msgid "DH_PPSH41_StickWeapon.ItemName"
-msgstr "PPSh-41 (35発マガジン)"
+msgstr "PPSh-41 (35rd)"
 
 msgid "DH_PPSh41Ammo.ItemName"
 msgstr "71発 7.62mm マガジン"
 
 msgid "DH_PPSh41Weapon.ItemName"
-msgstr "PPSh-41"
+msgstr "PPSh-41 (71rd)"
 
 msgid "DH_PTRDWeapon.ItemName"
 msgstr "PTRD-41"
