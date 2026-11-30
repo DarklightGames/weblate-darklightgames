@@ -161,9 +161,6 @@ msgstr "距离"
 msgid "DHArtillerySpottingScope.RangeHeaderString"
 msgstr "范围"
 
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "小队"
-
 msgid "DHArtillerySpottingScope.SelectedTargetText"
 msgstr "选定的目标"
 
@@ -171,10 +168,10 @@ msgid "DHArtillerySpottingScope.MeasurementToolText"
 msgstr "测量工具"
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "按 {0} 在火炮目标之间切换"
+msgstr "切换目标"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "按 {0} 选择火炮目标"
+msgstr "选择目标"
 
 msgid "DHArtillerySpottingScope.NoTargetsHint"
 msgstr "无可用目标"

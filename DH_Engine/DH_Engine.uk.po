@@ -380,7 +380,7 @@ msgid "DHATLoadMessage.UnLoaded"
 msgstr "Ракета була розряджена"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "Натисніть {0}, щоб вибрати артилерійську ціль"
+msgstr "Вибрати ціль"
 
 msgid "DHArtilleryTargetMessage.TargetInvalid"
 msgstr "Недійсна артилерійська ціль"
@@ -401,7 +401,7 @@ msgid "DHArtilleryMessage.BadLocationText"
 msgstr "Неприпустиме розташування цілі для {name}."
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "Натисніть {0}, щоб переключитися між артилерійськими цілями"
+msgstr "Змінити ціль"
 
 msgid "DHATLoadFailMessage.CantLoad"
 msgstr "{0} потрібно розгорнути для перезарядки"
@@ -2585,9 +2585,6 @@ msgstr "Сісти"
 
 msgid "DHWeaponPickupTouchMessage.Controls<0>.Text"
 msgstr "Взяти"
-
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Загін"
 
 msgid "DHArtillerySpottingScope.SelectedTargetText"
 msgstr "Обрана ціль"

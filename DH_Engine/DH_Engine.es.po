@@ -678,7 +678,7 @@ msgid "DHArtillerySpottingScope.LeftString"
 msgstr "Izquierda"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "Presiona {0} para seleccionar un objetivo de artillería"
+msgstr "Seleccionar objetivo"
 
 msgid "DHArtilleryTargetMessage.TargetMarkedHE"
 msgstr "{0} ha marcado un objetivo de apoyo de alto explosivo"
@@ -1006,10 +1006,7 @@ msgid "DHArtillerySpottingScope.MeasurementToolText"
 msgstr "Herramienta de medición"
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "Presiona {0} para seleccionar ciertos objetivos de artillería"
-
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Escuadra"
+msgstr "Cambiar objetivo"
 
 msgid "DHChatRoomMessage.CannotJoinCommandChannelText"
 msgstr ""

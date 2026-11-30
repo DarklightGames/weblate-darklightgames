@@ -215,7 +215,7 @@ msgid "DHArtillerySpottingScope.PitchHeaderString"
 msgstr "Возвышение"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "Нажмите {0}, чтобы выбрать артиллерийскую цель"
+msgstr "Выбрать цель"
 
 msgid "DHArtillerySpottingScope.NoTargetsHint"
 msgstr "Нет доступных целей"
@@ -551,7 +551,7 @@ msgid "DHArtilleryMessage.NotQualifiedText"
 msgstr "Вы не имеете права запрашивать {name}."
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "Нажмите {0} для переключения между артиллерийскими целями"
+msgstr "Сменить цель"
 
 msgid "DHArtilleryTargetMessage.TargetInvalid"
 msgstr "Неверная артиллерийская цель"
@@ -2858,9 +2858,6 @@ msgstr "Должность {role} теперь разблокирована."
 
 msgid "DHArtillerySpottingScope.MeasurementToolText"
 msgstr "Линейка"
-
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Отряд"
 
 msgid "DHArtillerySpottingScope.SelectedTargetText"
 msgstr "Выбранная цель"

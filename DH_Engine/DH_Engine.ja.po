@@ -80,9 +80,6 @@ msgstr "距離"
 msgid "DHArtillerySpottingScope.RangeHeaderString"
 msgstr "射距離"
 
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "分隊"
-
 msgid "DHArtillerySpottingScope.SelectedTargetText"
 msgstr "選択中の目標"
 
@@ -234,10 +231,10 @@ msgid "DHArtillerySpottingScope.MeasurementToolText"
 msgstr "測距ツール"
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "{0}を押して砲撃目標を切り替える"
+msgstr "目標を切り替え"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "{0}を押して砲撃目標を選択"
+msgstr "目標を選択"
 
 msgid "DHArtillerySpottingScope.NoTargetsHint"
 msgstr "砲撃目標がありません"

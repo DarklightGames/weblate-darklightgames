@@ -207,10 +207,10 @@ msgid "DHAxisSniperRoles.MyName"
 msgstr "Scharfschütze"
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "{0} drücken um zwischen Artilleriezielen zu wechseln"
+msgstr "Ziel wechseln"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "{0} drücken um ein Artillerieziel auszuwählen"
+msgstr "Ziel auswählen"
 
 msgid "DHArtilleryTargetMessage.TargetInvalid"
 msgstr "Unzulässe Artilleriezielkoordinaten"
@@ -584,9 +584,6 @@ msgstr "{0} wurde zum Adjutant des Gruppenführers befördert."
 
 msgid "DHSquadMessage.RallyPointBadLocation"
 msgstr "An diesem Standort kann kein Gruppensammelpunkt gesetzt werden."
-
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Gruppe"
 
 msgid "DHArtillerySpottingScope.MeasurementToolText"
 msgstr "Entfernungsmesser"

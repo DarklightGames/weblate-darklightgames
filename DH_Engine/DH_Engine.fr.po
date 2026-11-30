@@ -101,7 +101,7 @@ msgid "DHArtilleryMessage.UnavailableText"
 msgstr "{name} est indisponible en ce moment."
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "Appuyez sur {0} pour basculer sur chaque cible"
+msgstr "Changer de cible"
 
 msgid "DHAdminMessage.PlacedSpawnMessage"
 msgstr "L'Admin '{0}' a placé un spawn pour l'équipe {1}."
@@ -186,7 +186,7 @@ msgid "DHArtillerySpottingScope.RangeHeaderString"
 msgstr "Portée"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "Appuyez sur {0} pour sélectionner une cible"
+msgstr "Sélectionner une cible"
 
 msgid "DHArtilleryTargetMessage.TargetInvalid"
 msgstr "Cible invalide"
@@ -226,9 +226,6 @@ msgstr "{name} a été annulé."
 
 msgid "DHCommandMenu_ATGun.FatalText"
 msgstr "Pivotement indisponible"
-
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Groupe"
 
 msgid "DHArtillerySpottingScope.SelectedTargetText"
 msgstr "Cible sélectionnée"

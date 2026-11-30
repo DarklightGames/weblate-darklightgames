@@ -180,7 +180,7 @@ msgid "DHAdminMessage.PlacedSpawnMessage"
 msgstr "Administrator '{0}' postawił punkt odrodzenia dla {1} drużyny."
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "Wciśnij {0} aby przełączać między celami artyleryjskimi"
+msgstr "Zmień cel"
 
 msgid "DHAxisRadioOperatorRoles.MyName"
 msgstr "Radiooperator"
@@ -233,7 +233,7 @@ msgid "DHAxisSniperRoles.MyName"
 msgstr "Snajper"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "Wciśnij {0} by wybrać cel artyleryjski"
+msgstr "Wybierz cel"
 
 msgid "DHAdminMessage.DestroyedAllSpawnsMessage"
 msgstr ""
@@ -1119,9 +1119,6 @@ msgstr ""
 
 msgid "DHConstructionErrorMessage.ErrorMessages<22>"
 msgstr "Zbyt blisko celu {string}, musisz się oddalić o jeszcze {integer}m."
-
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Oddział"
 
 msgid "DHAxisAntiTankRoles.MyName"
 msgstr "Łowca Czołgów"

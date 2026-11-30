@@ -155,9 +155,6 @@ msgstr "Menzil"
 msgid "DHArtillerySpottingScope.PitchHeaderString"
 msgstr "Eğim"
 
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Manga"
-
 msgid "DHArtillerySpottingScope.SelectedTargetText"
 msgstr "Seçili Hedef"
 
@@ -165,10 +162,10 @@ msgid "DHArtillerySpottingScope.MeasurementToolText"
 msgstr "Ölçüm Aygıtı"
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "Topçu hedeflerini değiştirmek için {0} bas"
+msgstr "Hedef değiştir"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "Topçu hedefi seçmek için {0} bas"
+msgstr "Hedef seç"
 
 msgid "DHArtillerySpottingScope.NoTargetsHint"
 msgstr "Hedef mevcut değil"

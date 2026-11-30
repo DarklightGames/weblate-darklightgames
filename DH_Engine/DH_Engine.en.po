@@ -203,9 +203,6 @@ msgstr "Range"
 msgid "DHArtillerySpottingScope.PitchHeaderString"
 msgstr "Pitch"
 
-msgid "DHArtillerySpottingScope.SquadText"
-msgstr "Squad"
-
 msgid "DHArtillerySpottingScope.SelectedTargetText"
 msgstr "Selected Target"
 
@@ -213,10 +210,10 @@ msgid "DHArtillerySpottingScope.MeasurementToolText"
 msgstr "Measurement Tool"
 
 msgid "DHArtillerySpottingScope.TargetToggleHint"
-msgstr "Press {0} to toggle between artillery targets"
+msgstr "Change Target"
 
 msgid "DHArtillerySpottingScope.SelectTargetHint"
-msgstr "Press {0} to select an artillery target"
+msgstr "Select Target"
 
 msgid "DHArtillerySpottingScope.NoTargetsHint"
 msgstr "No targets available"
